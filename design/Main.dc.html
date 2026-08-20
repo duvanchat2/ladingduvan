@@ -1,0 +1,137 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+  <style>
+    body { margin: 0; background: #050807; -webkit-font-smoothing: antialiased; }
+    * { box-sizing: border-box; }
+    a { color: #00E58A; text-decoration: none; }
+    a:hover { color: #7CFFC4; }
+    p { margin: 0; }
+    h1, h2, h3 { margin: 0; }
+  </style>
+</helmet>
+
+<div style="--accent: {{accent}}; width: 390px; background: #080B0A; color: #F4F7F5; font-family: 'Archivo', 'Helvetica Neue', Helvetica, Arial, sans-serif; padding-bottom: 44px;">
+
+  <!-- Barra superior -->
+  <div style="display: flex; align-items: center; justify-content: space-between; height: 60px; padding: 0 20px; border-bottom: 1px solid #171E1C;">
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+        <path d="M11 4L6 9l5 5" stroke="#96A29C" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span style="font-size: 14px; font-weight: 500; color: #96A29C;">Recursos</span>
+    </div>
+    <span style="font-size: 14px; font-weight: 600; color: #F4F7F5; letter-spacing: -0.01em;">@byduvan_ai</span>
+  </div>
+
+  <!-- Hero -->
+  <div style="display: flex; flex-direction: column; gap: 18px; padding: 34px 20px 30px;">
+    <div style="display: flex; align-items: center; gap: 9px;">
+      <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--accent, #00E58A);"></span>
+      <span style="font-size: 11.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent, #00E58A);">Guía gratis · 12 min</span>
+    </div>
+
+    <h1 style="font-size: 46px; font-weight: 800; font-variation-settings: 'wdth' 66, 'wght' 800; line-height: 0.94; letter-spacing: -0.02em; color: #F4F7F5; text-wrap: balance;">
+      Tu WhatsApp responde solo, califica al cliente y <span style="color: var(--accent, #00E58A);">te pasa la venta lista.</span>
+    </h1>
+
+    <p style="font-size: 16.5px; line-height: 1.5; color: #96A29C; text-wrap: pretty;">
+      La guía exacta que uso para montar agentes de ventas en WhatsApp. Sin programar, sin equipo técnico, funcionando el mismo día.
+    </p>
+  </div>
+
+  <!-- Beneficios -->
+  <div style="display: flex; flex-direction: column; padding: 0 20px;">
+    <div style="display: flex; gap: 13px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #171E1C;">
+      <svg width="17" height="17" viewBox="0 0 16 16" fill="none" style="flex-shrink: 0; margin-top: 2px;">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="var(--accent, #00E58A)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p style="font-size: 15.5px; line-height: 1.45; color: #DCE4E0; text-wrap: pretty;">Montas el agente hoy mismo, aunque nunca hayas tocado una herramienta de IA.</p>
+    </div>
+    <div style="display: flex; gap: 13px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #171E1C;">
+      <svg width="17" height="17" viewBox="0 0 16 16" fill="none" style="flex-shrink: 0; margin-top: 2px;">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="var(--accent, #00E58A)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p style="font-size: 15.5px; line-height: 1.45; color: #DCE4E0; text-wrap: pretty;">Dejas de perder clientes por responder tarde: contesta en segundos, 24/7.</p>
+    </div>
+    <div style="display: flex; gap: 13px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #171E1C;">
+      <svg width="17" height="17" viewBox="0 0 16 16" fill="none" style="flex-shrink: 0; margin-top: 2px;">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="var(--accent, #00E58A)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p style="font-size: 15.5px; line-height: 1.45; color: #DCE4E0; text-wrap: pretty;">El agente filtra curiosos y te pasa solo a quien sí tiene con qué comprar.</p>
+    </div>
+    <div style="display: flex; gap: 13px; align-items: flex-start; padding: 16px 0; border-top: 1px solid #171E1C; border-bottom: 1px solid #171E1C;">
+      <svg width="17" height="17" viewBox="0 0 16 16" fill="none" style="flex-shrink: 0; margin-top: 2px;">
+        <path d="M3 8h10M9 4l4 4-4 4" stroke="var(--accent, #00E58A)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p style="font-size: 15.5px; line-height: 1.45; color: #DCE4E0; text-wrap: pretty;">Te llevas las plantillas de conversación ya escritas. Copias, pegas, ajustas.</p>
+    </div>
+  </div>
+
+  <!-- Formulario -->
+  <div style="padding: 30px 20px 0;">
+    <div style="display: flex; flex-direction: column; gap: 20px; background: #101514; border: 1px solid #1E2624; border-radius: 18px; padding: 22px 20px 24px;">
+
+      <h2 style="font-size: 27px; font-weight: 800; font-variation-settings: 'wdth' 72, 'wght' 800; line-height: 1.0; letter-spacing: -0.015em; color: #F4F7F5;">
+        Te la mando ahora mismo.
+      </h2>
+
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <label style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #7B8783;">Tu nombre</label>
+          <div style="display: flex; align-items: center; height: 56px; padding: 0 16px; background: #080B0A; border: 1px solid #262F2C; border-radius: 12px;">
+            <span style="font-size: 17px; font-weight: 500; color: #F4F7F5;">Duvan</span>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <label style="font-size: 12.5px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: #7B8783;">Tu WhatsApp</label>
+          <div style="display: flex; align-items: center; gap: 12px; height: 56px; padding: 0 16px; background: #080B0A; border: 1.5px solid var(--accent, #00E58A); border-radius: 12px; box-shadow: 0 0 0 4px rgba(0, 229, 138, 0.13);">
+            <span style="font-size: 17px; font-weight: 600; color: #96A29C;">+57</span>
+            <span style="width: 1px; height: 22px; background: #262F2C;"></span>
+            <span style="font-size: 17px; color: #4E5A56;">300 123 4567</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; justify-content: center; gap: 10px; height: 58px; background: var(--accent, #00E58A); border-radius: 12px;">
+        <span style="font-size: 17.5px; font-weight: 700; color: #04120C; letter-spacing: -0.01em;">Quiero mi guía</span>
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="#04120C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <p style="font-size: 12.5px; line-height: 1.45; color: #6B7772; text-align: center; text-wrap: pretty;">
+        Te llega la guía al instante. Cero spam, y te sales cuando quieras.
+      </p>
+    </div>
+  </div>
+
+  <!-- Prueba -->
+  <div style="display: flex; flex-direction: column; gap: 14px; padding: 34px 20px 0;">
+    <div style="width: 34px; height: 3px; background: var(--accent, #00E58A);"></div>
+    <p style="font-size: 18px; font-weight: 500; line-height: 1.4; color: #DCE4E0; letter-spacing: -0.01em; text-wrap: pretty;">
+      Es el mismo sistema que uso con mis clientes para bajar el tiempo de respuesta de horas a segundos.
+    </p>
+    <p style="font-size: 13.5px; font-weight: 500; color: #7B8783;">Duvan · @byduvan_ai</p>
+  </div>
+
+</div>
+</x-dc>
+
+<script data-dc-script data-props='{"accent":{"editor":"color","default":"#00E58A","options":["#00E58A","#00B4FF","#A3FF12","#FF5C39"],"section":"Marca"},"$preview":{"width":390,"height":1500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#00E58A' };
+  }
+}
+</script>
+</body>
+</html>

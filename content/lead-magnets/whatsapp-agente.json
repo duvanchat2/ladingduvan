@@ -1,0 +1,53 @@
+{
+  "slug": "whatsapp-agente",
+  "id": "whatsapp-agente-ago2026",
+  "campaign": "lanzamiento-agosto-2026",
+  "published": true,
+  "featured": true,
+  "publishedAt": "2026-08-01",
+
+  "eyebrow": "Guía gratis · 12 min de lectura",
+  "title": "Crea tu primer agente de ventas para WhatsApp",
+  "shortDescription": "El paso a paso para montar un agente que responde, califica y agenda por ti mientras duermes. Sin programar nada.",
+
+  "headline": "Tu WhatsApp responde solo, califica al cliente y te pasa la venta lista.",
+  "subheadline": "La guía exacta que uso para montar agentes de ventas en WhatsApp. Sin programar, sin equipo técnico, funcionando el mismo día.",
+
+  "benefits": [
+    "Montas el agente hoy mismo, aunque nunca hayas tocado una herramienta de IA.",
+    "Dejas de perder clientes por responder tarde: contesta en segundos, 24/7.",
+    "El agente filtra curiosos y te pasa solo a quien sí tiene con qué comprar.",
+    "Te llevas las plantillas de conversación ya escritas. Copias, pegas, ajustas."
+  ],
+
+  "proofLine": "Es el mismo sistema que uso con mis clientes para bajar el tiempo de respuesta de horas a segundos.",
+
+  "cta": "Quiero mi guía",
+  "cardCta": "Quiero esto",
+
+  "form": {
+    "namePlaceholder": "¿Cómo te llamas?",
+    "phonePlaceholder": "300 123 4567",
+    "sending": "Preparando tu guía..."
+  },
+
+  "thanks": {
+    "eyebrow": "Listo",
+    "title": "Aquí está tu guía, {nombre}.",
+    "body": "Descárgala o léela aquí mismo. Y si quieres las plantillas y los casos reales que publico cada semana, únete al canal — es donde mando todo primero.",
+    "whatsappCta": "Únete al canal de WhatsApp",
+    "whatsappNote": "Ahí publico las herramientas nuevas antes que en Instagram."
+  },
+
+  "resource": {
+    "type": "pdf",
+    "file": "recursos/whatsapp-agente.pdf",
+    "source": "content/recursos/whatsapp-agente.md",
+    "downloadName": "agente-de-ventas-whatsapp-byduvan.pdf",
+    "label": "Descargar la guía en PDF"
+  },
+
+  "seo": {
+    "description": "Guía gratis: monta tu primer agente de ventas para WhatsApp sin programar. Plantillas incluidas."
+  }
+}

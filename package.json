@@ -1,0 +1,14 @@
+{
+  "name": "ladingduvan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de captura de leads con multiples lead magnets para @byduvan_ai",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "new": "node scripts/new-magnet.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}

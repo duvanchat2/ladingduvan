@@ -1,0 +1,31 @@
+{
+  "artboards": [
+    { "file": "Biblioteca.dc.html", "title": "1 · Biblioteca", "x": 0, "y": 0, "w": 390, "h": 1400 },
+    { "file": "Main.dc.html", "title": "2 · Landing del recurso", "x": 490, "y": 0, "w": 390, "h": 1520 },
+    { "file": "Gracias.dc.html", "title": "3 · Gracias + entrega", "x": 980, "y": 0, "w": 390, "h": 1540 }
+  ],
+  "annotations": [
+    {
+      "id": "flujo",
+      "x": 0,
+      "y": -210,
+      "w": 560,
+      "text": "Flujo completo: Reel de Instagram -> Biblioteca -> Landing del recurso -> Gracias -> Canal de WhatsApp.\n\nEstas 3 pantallas son la plantilla. Cada lead magnet nuevo reusa las mismas: solo cambia el contenido."
+    },
+    {
+      "id": "plantilla-tarjeta",
+      "x": -300,
+      "y": 700,
+      "w": 250,
+      "text": "La segunda tarjeta es el molde del proximo recurso. Lo que va entre [corchetes] lo llenas cuando definas el de septiembre."
+    },
+    {
+      "id": "acento",
+      "x": 490,
+      "y": -210,
+      "w": 380,
+      "text": "El color de marca es una sola perilla: cambialo arriba del artboard y se actualiza toda la pantalla. Ahi puedes comparar verde IA contra azul electrico."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

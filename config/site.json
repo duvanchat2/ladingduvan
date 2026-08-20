@@ -1,0 +1,42 @@
+{
+  "name": "Duvan",
+  "handle": "@byduvan_ai",
+  "tagline": "IA aplicada a marketing y ventas",
+  "url": "https://recursos.byduvan.ai",
+  "lang": "es",
+  "locale": "es_CO",
+
+  "brand": {
+    "accent": "#00E58A",
+    "accentSoft": "#7CFFC4",
+    "accentInk": "#04120C"
+  },
+
+  "whatsapp": {
+    "channelUrl": "https://whatsapp.com/channel/REEMPLAZA-ESTE-LINK",
+    "channelName": "Canal de WhatsApp de @byduvan_ai",
+    "defaultCountryCode": "+57"
+  },
+
+  "backend": {
+    "endpoint": "",
+    "timeoutMs": 8000
+  },
+
+  "social": {
+    "instagram": "https://instagram.com/byduvan_ai",
+    "youtube": ""
+  },
+
+  "legal": {
+    "privacyNote": "Uso tu nombre y tu WhatsApp solo para enviarte el recurso y avisarte cuando publico algo nuevo. Cero spam, y te sales cuando quieras.",
+    "email": "hola@byduvan.ai"
+  },
+
+  "biblioteca": {
+    "eyebrow": "Recursos gratis",
+    "title": "Todo lo que uso para vender con IA. Gratis.",
+    "subtitle": "Guías cortas y plantillas que aplicas hoy en tu negocio. Sin teoría, sin relleno. Elige la que necesitas ahora.",
+    "emptyState": "Estoy preparando el próximo recurso. Vuelve en unos días."
+  }
+}
