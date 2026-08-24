@@ -100,9 +100,10 @@ export function parseBlocks(markdown) {
 }
 
 /**
- * Renderiza los bloques a un Buffer PDF.
+ * Renderiza los bloques a un PDF.
  * @param {string} markdown
  * @param {{title:string, accent:string, author:string, subject:string, footer:string}} meta
+ * @returns {{buffer: Buffer, pageCount: number}}
  */
 export function renderGuidePdf(markdown, meta = {}) {
   const accentRaw = hexToRgb(meta.accent || '#00E58A');
@@ -185,7 +186,7 @@ export function renderGuidePdf(markdown, meta = {}) {
     lastType = block.type;
   }
 
-  return doc.toBuffer();
+  return { buffer: doc.toBuffer(), pageCount: doc.pages.length };
 }
 
 function drawCover(doc, title, accent) {
